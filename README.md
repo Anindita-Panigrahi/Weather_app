@@ -1,12 +1,80 @@
-# React + Vite
+# 🌤️ Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and elegant weather application built with **React**, **Vite**, and **OpenWeatherMap API**. Search for any city and get real-time temperature, weather condition, humidity, and wind speed.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔧 Features
 
-## Expanding the ESLint configuration
+- 🔍 Search weather by city name
+- 🌡️ Real-time temperature and weather icon
+- 💧 Humidity and wind speed
+- 📱 Responsive UI
+- ☁️ Weather icons based on current condition
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Tech Stack
+
+- **React**
+- **Vite**
+- **JavaScript (ES6+)**
+- **OpenWeatherMap API**
+- **CSS**
+
+---
+
+## 🌐 API Reference
+
+This app uses the [OpenWeatherMap API](https://openweathermap.org/current) to fetch real-time weather data.
+
+> 🔐 **Note:** You’ll need an API key from [https://openweathermap.org/api](https://openweathermap.org/api)
+
+---
+
+## 📁 Project Structure
+
+WEATHER_APP/
+├── public/
+├── src/
+│ ├── assets/ # Weather icons
+│ │ ├── clear.png
+│ │ ├── cloud.png
+│ │ ├── drizzle.png
+│ │ ├── humidity.png
+│ │ ├── rain.png
+│ │ ├── search.png
+│ │ ├── snow.png
+│ │ └── wind.png
+│ ├── components/
+│ │ ├── Weather.jsx # Weather component logic
+│ │ └── Weather.css # Weather component styles
+│ ├── App.jsx # Main app component
+│ ├── index.css # Global styles
+│ └── main.jsx # Entry point
+├── .env # API Key (not committed)
+├── .gitignore
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+
+
+---
+
+## 🌐 OpenWeatherMap API
+
+This app uses the [OpenWeatherMap Current Weather API](https://openweathermap.org/current).
+
+### 🔐 Environment Setup
+
+Create a `.env` file in the root with your API key:
+
+```env
+VITE_APP_ID=your_api_key_here
+
+**(never commit your env setup)**
+
+🙋‍♀️ Author
+Made with 💙 by Anindita Panigrahi
+
