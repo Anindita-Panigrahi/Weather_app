@@ -72,9 +72,10 @@ Create a `.env` file in the root with your API key:
 
 ```env
 VITE_APP_ID=your_api_key_here
+⚠️ Never commit your .env file!
 
-**(never commit your env setup)**
+---
 
-🙋‍♀️ Author
+##🙋‍♀️ Author
 Made with 💙 by Anindita Panigrahi
 
